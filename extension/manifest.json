@@ -1,0 +1,45 @@
+{
+  "manifest_version": 3,
+  "name": "Meet Companion",
+  "version": "1.0.0",
+  "description": "AI Meeting Assistant for transcription and summaries.",
+  "permissions": [
+    "activeTab",
+    "storage",
+    "scripting",
+    "tabCapture",
+    "offscreen"
+  ],
+  "host_permissions": [
+    "https://meet.google.com/*",
+    "https://*.zoom.us/*",
+    "https://teams.microsoft.com/*",
+    "https://vimeo.com/*",
+    "https://*.vimeo.com/*"
+  ],
+  "background": {
+    "service_worker": "src/background/index.ts",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://meet.google.com/*",
+        "https://*.zoom.us/*",
+        "https://teams.microsoft.com/*",
+        "https://vimeo.com/*",
+        "https://*.vimeo.com/*"
+      ],
+      "js": ["src/content/index.tsx"]
+    }
+  ],
+  "action": {
+    "default_popup": "index.html"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["src/offscreen/index.html"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}

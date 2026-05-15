@@ -1,0 +1,21 @@
+import"./modulepreload-polyfill-B5Qt9EMX.js";import{c as r,j as e,R as a}from"./index-DfLpkR8d.js";import{c as s,m as n}from"./createLucideIcon-D8-eoRAU.js";/**
+ * @license lucide-react v0.300.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const c=s("Activity",[["path",{d:"M22 12h-4l-3 9L9 3l-3 9H2",key:"d5dnw9"}]]);/**
+ * @license lucide-react v0.300.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const o=s("Mic",[["path",{d:"M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z",key:"131961"}],["path",{d:"M19 10v2a7 7 0 0 1-14 0v-2",key:"1vc78b"}],["line",{x1:"12",x2:"12",y1:"19",y2:"22",key:"x3vr5v"}]]);/**
+ * @license lucide-react v0.300.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const d=s("Settings",[["path",{d:"M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z",key:"1qme2f"}],["circle",{cx:"12",cy:"12",r:"3",key:"1v7zrd"}]]);/**
+ * @license lucide-react v0.300.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const m=s("StopCircle",[["circle",{cx:"12",cy:"12",r:"10",key:"1mglay"}],["rect",{width:"6",height:"6",x:"9",y:"9",key:"1wrtvo"}]]),x=()=>{const[t,i]=a.useState(!1),l=()=>{i(!t),chrome.runtime.sendMessage({action:t?"STOP_RECORDING":"START_RECORDING"})};return e.jsxs("div",{className:"flex flex-col h-full bg-slate-950 text-white p-4",children:[e.jsxs("header",{className:"flex items-center justify-between mb-6",children:[e.jsx("h1",{className:"text-xl font-bold bg-gradient-to-r from-blue-400 to-indigo-500 bg-clip-text text-transparent",children:"Meet Companion"}),e.jsx("button",{className:"p-2 hover:bg-slate-800 rounded-full transition-colors",children:e.jsx(d,{size:20,className:"text-slate-400"})})]}),e.jsxs("main",{className:"flex-1 flex flex-col items-center justify-center",children:[e.jsxs(n.div,{animate:{scale:t?[1,1.1,1]:1},transition:{repeat:1/0,duration:2},className:"relative",children:[e.jsx("button",{onClick:l,className:`w-32 h-32 rounded-full flex items-center justify-center shadow-lg transition-all duration-300 ${t?"bg-red-500/20 text-red-500 shadow-red-500/50":"bg-indigo-500/20 text-indigo-500 shadow-indigo-500/50 hover:bg-indigo-500/30"}`,children:t?e.jsx(m,{size:48}):e.jsx(o,{size:48})}),t&&e.jsx("div",{className:"absolute -inset-4 border-2 border-red-500/30 rounded-full animate-ping"})]}),e.jsxs("div",{className:"mt-8 text-center",children:[e.jsx("h2",{className:"text-2xl font-semibold mb-2",children:t?"Recording Active":"Ready to Record"}),e.jsx("p",{className:"text-slate-400 text-sm",children:t?"Capturing meeting audio and transcribing...":"Join a meeting to start automatic capture."})]}),t&&e.jsxs("div",{className:"mt-8 w-full bg-slate-900 rounded-lg p-4 border border-slate-800",children:[e.jsxs("div",{className:"flex items-center gap-2 mb-2 text-sm text-slate-300",children:[e.jsx(c,{size:16,className:"text-green-400"}),e.jsx("span",{children:"Live Transcript"})]}),e.jsx("p",{className:"text-slate-500 text-sm italic",children:'"So as we discussed earlier, the main feature..."'})]})]}),e.jsx("footer",{className:"mt-auto pt-4 border-t border-slate-800",children:e.jsx("button",{className:"w-full py-2 bg-slate-800 hover:bg-slate-700 rounded-md text-sm font-medium transition-colors",onClick:()=>chrome.tabs.create({url:"src/dashboard/index.html"}),children:"Open Dashboard"})})]})};r.createRoot(document.getElementById("root")).render(e.jsx(a.StrictMode,{children:e.jsx(x,{})}));

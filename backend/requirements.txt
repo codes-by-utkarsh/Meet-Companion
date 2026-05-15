@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+websockets
+pydantic
+pydantic-settings
+sqlalchemy
+psycopg2-binary
+alembic
+openai
+python-multipart
+faster-whisper
+redis
+aiofiles
